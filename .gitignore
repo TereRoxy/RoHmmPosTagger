@@ -1,0 +1,64 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+.venv/*
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Data dumps and large files (ignore common large dump formats)
+data/*.bz2
+data/*.xml
+data/*.db
+data/*.sqlite
+data/*.dump
+
+# Chunked outputs and intermediate files
+data/*.part*
+
+# Cache
+.cache/
+
+# Misc
+.ropeproject/
+DOCUMENTATION.md
+
